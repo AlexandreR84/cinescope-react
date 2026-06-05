@@ -38,9 +38,15 @@ O CineScope e uma Single Page Application feita em React. A aplicacao permite na
 - Navegacao programatica com `useNavigate`.
 - Componente criativo interativo: Roleta de Cena.
 
-## Componente criativo obrigatorio
+## Identificacao e descricao do componente criativo
 
-O componente criativo escolhido foi a Roleta de Cena. Ele apresenta uma roda visual com climas narrativos, como Epico, Tenso, Romantico e Nostalgico. Ao clicar em Girar roleta, a interface altera a selecao da roda e exibe dinamicamente uma recomendacao do catalogo relacionada ao clima escolhido.
+**Nome do componente:** Roleta de Cena.
+
+**Localizacao no projeto:** `src/components/SceneRoulette/SceneRoulette.jsx`.
+
+**Descricao:** A Roleta de Cena e um componente criativo autoral desenvolvido para o tema Catalogo de Cinema e Series. Ela apresenta uma roda visual dividida por climas narrativos, como Epico, Tenso, Romantico, Complexo, Nostalgico e Surpreendente. Ao clicar no botao Girar roleta ou na propria roda, a interface altera a selecao visual e exibe dinamicamente uma recomendacao do catalogo relacionada ao clima escolhido.
+
+**Interacao com o usuario:** O componente utiliza evento de clique para girar a roleta, atualizar o estado interno e trocar o filme ou serie recomendado. Essa interacao causa uma mudanca visual perceptivel na roda e no painel de recomendacao.
 
 Outras ideias possiveis para apresentar ao professor:
 
