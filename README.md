@@ -48,12 +48,6 @@ O CineScope e uma Single Page Application feita em React. A aplicacao permite na
 
 **Interacao com o usuario:** O componente utiliza evento de clique para girar a roleta, atualizar o estado interno e trocar o filme ou serie recomendado. Essa interacao causa uma mudanca visual perceptivel na roda e no painel de recomendacao.
 
-Outras ideias possiveis para apresentar ao professor:
-
-- Mapa de Maratona: uma linha do tempo interativa para organizar a ordem dos filmes e series que o usuario pretende assistir.
-- Laboratorio de Humor: controles de intensidade, suspense e leveza que recalculam recomendacoes.
-- Cabine de Ingresso: um painel visual em formato de bilhete que muda conforme o usuario escolhe genero, duracao e nota minima.
-
 ## Instalacao
 
 ```bash
