@@ -1,0 +1,8 @@
+.page {
+  width: min(1160px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+.section {
+  padding-top: 44px;
+}
